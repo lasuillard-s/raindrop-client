@@ -6,7 +6,7 @@
 
 An Axios client for Raindrop.io, generated with OpenAPI Generator.
 
-## ✨ Features
+## Features
 
 raindrop-client is a TypeScript package with these features:
 
@@ -15,7 +15,7 @@ raindrop-client is a TypeScript package with these features:
 - **Convenience wrappers** for authentication, collections, raindrops, and tree helpers
 - **Type-checked and recorded tests** to detect schema drift and behavior changes
 
-## 🚀 How to use
+## How to use
 
 Install raindrop-client from npm to use it in your own code:
 
@@ -91,14 +91,14 @@ Interactive Node.js REPL example:
 
 For the full API surface, see the generated source under [`src/generated`](./src/generated) or the online documentation at [lasuillard-s.github.io/raindrop-client](https://lasuillard-s.github.io/raindrop-client/).
 
-## ⚠️ Limitations
+## Limitations
 
 Because this package is based on an unofficial OpenAPI specification, some endpoints or response shapes may differ from the live Raindrop.io API. Pro-only features are not covered by the schema.
 
-## 💖 Contributing
+## Contributing
 
 Please refer to [CONTRIBUTING.md](./CONTRIBUTING.md) for more information on how to contribute to this project.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.

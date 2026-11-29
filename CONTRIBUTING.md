@@ -1,16 +1,16 @@
-# ❤️‍🔥 Contributing to this project
+# Contributing to this project
 
 Thank you for your interest in contributing to **raindrop-client**.
 
-## 🐛 Reporting issues
+## Reporting issues
 
 Please report issues in our [GitHub repository](https://github.com/lasuillard-s/raindrop-client/issues). Before submitting an issue, search for existing issues to avoid duplicates.
 
-## 🏗️ Project overview
+## Project overview
 
 This project is an unofficial Axios client for the Raindrop.io API. It uses the OpenAPI schema in this repository to generate the published package and the test fixtures that keep the schema aligned with the API.
 
-### 🛠️ Tech stack
+### Tech stack
 
 This project uses:
 
@@ -21,7 +21,7 @@ This project uses:
 - [Biome](https://biomejs.dev/) for formatting and linting
 - [tsup](https://tsup.egoist.dev/) for package builds
 
-### 📂 Key directory structure
+### Key directory structure
 
 - `src/`: Source code
 - `src/client/`: Handwritten client wrappers and convenience methods
@@ -35,7 +35,7 @@ This project uses:
 - `openapitools.json`: OpenAPI Generator CLI configuration
 - `package.json`: Project configuration and dependencies
 
-## 🔧 Set up the development environment
+## Set up the development environment
 
 The repository provides a Nix-based development environment. Run `nix develop` to enter the shell, then run `just install` to install dependencies.
 
@@ -49,11 +49,11 @@ The Nix shell provides the tools used in this repository, including:
 
 If you prefer a Dev Container, an example configuration is available in [`.devcontainer.example/devcontainer.json`](./.devcontainer.example/devcontainer.json). Copy it to `.devcontainer/devcontainer.json` to use it locally.
 
-## ✅ Verifying changes
+## Verifying changes
 
 Before opening a pull request, run `just ci` to verify formatting, linting, type checks, generated code, and tests.
 
-### 🧪 Test setup
+### Test setup
 
 This project uses [Vitest](https://vitest.dev/) for unit and type tests and [Polly.js](https://netflix.github.io/pollyjs/#/) for HTTP request recording. Run `npm run test` to execute the full suite. You can also run them separately:
 
@@ -91,11 +91,11 @@ The generation flow is:
 1. After all tests complete, `generateAllTests()` writes the type-check files.
 1. Generated files are formatted with Biome.
 
-## ✨ Submitting changes
+## Submitting changes
 
 Please open pull requests on GitHub. Before submitting, make sure `just ci` passes and that any regenerated files are included in the change.
 
-## 🚀 Release process
+## Release process
 
 The repository uses GitHub Actions for releases and documentation:
 
