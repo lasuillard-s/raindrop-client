@@ -19,23 +19,23 @@ it("getAllHighlights", async ({
 
   generateTypeTest({ type: "GetAllHighlightsResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "count": 1,
-		  "items": [
-		    {
-		      "_id": "6a71378c6fae3e83cf626adc",
-		      "created": "2026-08-04T00:51:24.097Z",
-		      "link": "https://raindrop.io",
-		      "note": "",
-		      "raindropRef": 1809459646,
-		      "tags": [],
-		      "text": "ignore",
-		      "title": "getAllHighlights",
-		    },
-		  ],
-		  "result": true,
-		}
-	`);
+    {
+      "count": 1,
+      "items": [
+        {
+          "_id": "<OBJECT_ID>",
+          "created": "<TIMESTAMP>",
+          "link": "https://raindrop.io",
+          "note": "",
+          "raindropRef": "<ID>",
+          "tags": [],
+          "text": "ignore",
+          "title": "getAllHighlights",
+        },
+      ],
+      "result": true,
+    }
+  `);
 });
 
 it("getHighlightsInCollection", async ({
@@ -61,21 +61,21 @@ it("getHighlightsInCollection", async ({
 
   generateTypeTest({ type: "GetHighlightsInCollectionResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "count": 1,
-		  "items": [
-		    {
-		      "_id": "6a71378dac9e1cc6f4344211",
-		      "created": "2026-08-04T00:51:25.301Z",
-		      "link": "https://raindrop.io",
-		      "note": "",
-		      "raindropRef": 1809459960,
-		      "tags": [],
-		      "text": "ignore",
-		      "title": "getHighlightsInCollection",
-		    },
-		  ],
-		  "result": true,
-		}
-	`);
+    {
+      "count": 1,
+      "items": [
+        {
+          "_id": "<OBJECT_ID>",
+          "created": "<TIMESTAMP>",
+          "link": "https://raindrop.io",
+          "note": "",
+          "raindropRef": "<ID>",
+          "tags": [],
+          "text": "ignore",
+          "title": "getHighlightsInCollection",
+        },
+      ],
+      "result": true,
+    }
+  `);
 });

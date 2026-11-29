@@ -20,76 +20,76 @@ it("getRootCollections", async ({
 
   generateTypeTest({ type: "GetRootCollectionsResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "items": [
-		    {
-		      "_id": 73607398,
-		      "access": {
-		        "draggable": true,
-		        "for": 2067190,
-		        "level": 4,
-		        "root": false,
-		      },
-		      "author": true,
-		      "count": 0,
-		      "cover": [],
-		      "created": "2026-08-04T00:50:50.616Z",
-		      "creatorRef": {
-		        "_id": 2067190,
-		        "email": "",
-		        "name": "miyil99106",
-		      },
-		      "description": "",
-		      "expanded": true,
-		      "lastAction": "2026-08-04T00:50:50.616Z",
-		      "lastUpdate": "2026-08-04T00:50:50.616Z",
-		      "parent": null,
-		      "public": false,
-		      "slug": "get-root-collections",
-		      "sort": 0,
-		      "title": "getRootCollections",
-		      "user": {
-		        "$id": 2067190,
-		        "$ref": "users",
-		      },
-		      "view": "list",
-		    },
-		    {
-		      "_id": 73607399,
-		      "access": {
-		        "draggable": true,
-		        "for": 2067190,
-		        "level": 4,
-		        "root": false,
-		      },
-		      "author": true,
-		      "count": 0,
-		      "cover": [],
-		      "created": "2026-08-04T00:50:51.038Z",
-		      "creatorRef": {
-		        "_id": 2067190,
-		        "email": "",
-		        "name": "miyil99106",
-		      },
-		      "description": "",
-		      "expanded": true,
-		      "lastAction": "2026-08-04T00:50:51.037Z",
-		      "lastUpdate": "2026-08-04T00:50:51.038Z",
-		      "parent": null,
-		      "public": false,
-		      "slug": "get-root-collections",
-		      "sort": 0,
-		      "title": "getRootCollections",
-		      "user": {
-		        "$id": 2067190,
-		        "$ref": "users",
-		      },
-		      "view": "list",
-		    },
-		  ],
-		  "result": true,
-		}
-	`);
+    {
+      "items": [
+        {
+          "_id": "<ID>",
+          "access": {
+            "draggable": true,
+            "for": "<ID>",
+            "level": 4,
+            "root": false,
+          },
+          "author": true,
+          "count": 0,
+          "cover": [],
+          "created": "<TIMESTAMP>",
+          "creatorRef": {
+            "_id": "<ID>",
+            "email": "",
+            "name": "<NAME>",
+          },
+          "description": "",
+          "expanded": true,
+          "lastAction": "<TIMESTAMP>",
+          "lastUpdate": "<TIMESTAMP>",
+          "parent": null,
+          "public": false,
+          "slug": "get-root-collections",
+          "sort": 0,
+          "title": "getRootCollections",
+          "user": {
+            "$id": "<ID>",
+            "$ref": "users",
+          },
+          "view": "list",
+        },
+        {
+          "_id": "<ID>",
+          "access": {
+            "draggable": true,
+            "for": "<ID>",
+            "level": 4,
+            "root": false,
+          },
+          "author": true,
+          "count": 0,
+          "cover": [],
+          "created": "<TIMESTAMP>",
+          "creatorRef": {
+            "_id": "<ID>",
+            "email": "",
+            "name": "<NAME>",
+          },
+          "description": "",
+          "expanded": true,
+          "lastAction": "<TIMESTAMP>",
+          "lastUpdate": "<TIMESTAMP>",
+          "parent": null,
+          "public": false,
+          "slug": "get-root-collections",
+          "sort": 0,
+          "title": "getRootCollections",
+          "user": {
+            "$id": "<ID>",
+            "$ref": "users",
+          },
+          "view": "list",
+        },
+      ],
+      "result": true,
+    }
+  `);
 });
 
 it("reorderAllCollections", async ({ client, expect, generateTypeTest }) => {
@@ -117,14 +117,14 @@ it("removeCollections", async ({
 
   generateTypeTest({ type: "RemoveCollectionsResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "ids": [
-		    73607400,
-		  ],
-		  "modified": 1,
-		  "result": true,
-		}
-	`);
+    {
+      "ids": [
+        "<ID>",
+      ],
+      "modified": 1,
+      "result": true,
+    }
+  `);
 });
 
 it("getChildCollections", async ({
@@ -148,79 +148,79 @@ it("getChildCollections", async ({
   generateTypeTest({ type: "GetChildCollectionsResponse" });
   expect(response.data.items.length).toBe(2);
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "items": [
-		    {
-		      "_id": 73607401,
-		      "access": {
-		        "draggable": true,
-		        "for": 2067190,
-		        "level": 4,
-		        "root": false,
-		      },
-		      "author": true,
-		      "count": 0,
-		      "cover": [],
-		      "created": "2026-08-04T00:50:56.331Z",
-		      "creatorRef": {
-		        "_id": 2067190,
-		        "email": "",
-		        "name": "miyil99106",
-		      },
-		      "description": "",
-		      "expanded": true,
-		      "lastAction": "2026-08-04T00:50:56.330Z",
-		      "lastUpdate": "2026-08-04T00:50:56.331Z",
-		      "parent": null,
-		      "public": false,
-		      "slug": "get-child-collections",
-		      "sort": 0,
-		      "title": "getChildCollections",
-		      "user": {
-		        "$id": 2067190,
-		        "$ref": "users",
-		      },
-		      "view": "list",
-		    },
-		    {
-		      "_id": 73607402,
-		      "access": {
-		        "draggable": true,
-		        "for": 2067190,
-		        "level": 4,
-		        "root": false,
-		      },
-		      "author": true,
-		      "count": 0,
-		      "cover": [],
-		      "created": "2026-08-04T00:50:56.756Z",
-		      "creatorRef": {
-		        "_id": 2067190,
-		        "email": "",
-		        "name": "miyil99106",
-		      },
-		      "description": "",
-		      "expanded": true,
-		      "lastAction": "2026-08-04T00:50:56.756Z",
-		      "lastUpdate": "2026-08-04T00:50:56.756Z",
-		      "parent": {
-		        "$id": 73607401,
-		        "$ref": "collections",
-		      },
-		      "public": false,
-		      "slug": "get-child-collections",
-		      "sort": 0,
-		      "title": "getChildCollections",
-		      "user": {
-		        "$id": 2067190,
-		        "$ref": "users",
-		      },
-		      "view": "list",
-		    },
-		  ],
-		  "result": true,
-		}
-	`);
+    {
+      "items": [
+        {
+          "_id": "<ID>",
+          "access": {
+            "draggable": true,
+            "for": "<ID>",
+            "level": 4,
+            "root": false,
+          },
+          "author": true,
+          "count": 0,
+          "cover": [],
+          "created": "<TIMESTAMP>",
+          "creatorRef": {
+            "_id": "<ID>",
+            "email": "",
+            "name": "<NAME>",
+          },
+          "description": "",
+          "expanded": true,
+          "lastAction": "<TIMESTAMP>",
+          "lastUpdate": "<TIMESTAMP>",
+          "parent": null,
+          "public": false,
+          "slug": "get-child-collections",
+          "sort": 0,
+          "title": "getChildCollections",
+          "user": {
+            "$id": "<ID>",
+            "$ref": "users",
+          },
+          "view": "list",
+        },
+        {
+          "_id": "<ID>",
+          "access": {
+            "draggable": true,
+            "for": "<ID>",
+            "level": 4,
+            "root": false,
+          },
+          "author": true,
+          "count": 0,
+          "cover": [],
+          "created": "<TIMESTAMP>",
+          "creatorRef": {
+            "_id": "<ID>",
+            "email": "",
+            "name": "<NAME>",
+          },
+          "description": "",
+          "expanded": true,
+          "lastAction": "<TIMESTAMP>",
+          "lastUpdate": "<TIMESTAMP>",
+          "parent": {
+            "$id": "<ID>",
+            "$ref": "collections",
+          },
+          "public": false,
+          "slug": "get-child-collections",
+          "sort": 0,
+          "title": "getChildCollections",
+          "user": {
+            "$id": "<ID>",
+            "$ref": "users",
+          },
+          "view": "list",
+        },
+      ],
+      "result": true,
+    }
+  `);
 });
 
 it("getCollection", async ({
@@ -235,42 +235,42 @@ it("getCollection", async ({
 
   generateTypeTest({ type: "GetCollectionResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "_id": 73607404,
-		    "access": {
-		      "draggable": true,
-		      "for": 2067190,
-		      "level": 4,
-		      "root": false,
-		    },
-		    "author": true,
-		    "count": 0,
-		    "cover": [],
-		    "created": "2026-08-04T00:50:57.580Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "description": "",
-		    "expanded": true,
-		    "lastAction": "2026-08-04T00:50:57.580Z",
-		    "lastUpdate": "2026-08-04T00:50:57.580Z",
-		    "parent": null,
-		    "public": false,
-		    "slug": "get-collection",
-		    "sort": 0,
-		    "title": "getCollection",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		    "view": "list",
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "_id": "<ID>",
+        "access": {
+          "draggable": true,
+          "for": "<ID>",
+          "level": 4,
+          "root": false,
+        },
+        "author": true,
+        "count": 0,
+        "cover": [],
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "description": "",
+        "expanded": true,
+        "lastAction": "<TIMESTAMP>",
+        "lastUpdate": "<TIMESTAMP>",
+        "parent": null,
+        "public": false,
+        "slug": "get-collection",
+        "sort": 0,
+        "title": "getCollection",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+        "view": "list",
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("updateCollection", async ({
@@ -295,42 +295,42 @@ it("updateCollection", async ({
 
   generateTypeTest({ type: "UpdateCollectionResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "_id": 73607405,
-		    "access": {
-		      "draggable": true,
-		      "for": 2067190,
-		      "level": 4,
-		      "root": false,
-		    },
-		    "author": true,
-		    "count": 0,
-		    "cover": [],
-		    "created": "2026-08-04T00:50:58.365Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "description": "",
-		    "expanded": true,
-		    "lastAction": "2026-08-04T00:50:58.365Z",
-		    "lastUpdate": "2026-08-04T00:50:58.825Z",
-		    "parent": null,
-		    "public": true,
-		    "slug": "updated-collection",
-		    "sort": 0,
-		    "title": "updatedCollection",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		    "view": "list",
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "_id": "<ID>",
+        "access": {
+          "draggable": true,
+          "for": "<ID>",
+          "level": 4,
+          "root": false,
+        },
+        "author": true,
+        "count": 0,
+        "cover": [],
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "description": "",
+        "expanded": true,
+        "lastAction": "<TIMESTAMP>",
+        "lastUpdate": "<TIMESTAMP>",
+        "parent": null,
+        "public": true,
+        "slug": "updated-collection",
+        "sort": 0,
+        "title": "updatedCollection",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+        "view": "list",
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("removeCollection", async ({
@@ -364,43 +364,43 @@ it("createCollection", async ({ client, expect, generateTypeTest }) => {
 
   generateTypeTest({ type: "CreateCollectionResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "__v": 0,
-		    "_id": 73607408,
-		    "access": {
-		      "draggable": true,
-		      "for": 2067190,
-		      "level": 4,
-		      "root": false,
-		    },
-		    "author": true,
-		    "count": 0,
-		    "cover": [],
-		    "created": "2026-08-04T00:51:00.061Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "description": "",
-		    "expanded": true,
-		    "lastAction": "2026-08-04T00:51:00.060Z",
-		    "lastUpdate": "2026-08-04T00:51:00.061Z",
-		    "parent": null,
-		    "public": false,
-		    "slug": "create-collection-test",
-		    "sort": 0,
-		    "title": "createCollectionTest",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		    "view": "list",
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "__v": 0,
+        "_id": "<ID>",
+        "access": {
+          "draggable": true,
+          "for": "<ID>",
+          "level": 4,
+          "root": false,
+        },
+        "author": true,
+        "count": 0,
+        "cover": [],
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "description": "",
+        "expanded": true,
+        "lastAction": "<TIMESTAMP>",
+        "lastUpdate": "<TIMESTAMP>",
+        "parent": null,
+        "public": false,
+        "slug": "create-collection-test",
+        "sort": 0,
+        "title": "createCollectionTest",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+        "view": "list",
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("uploadCollectionCover", async ({
@@ -425,45 +425,45 @@ it("uploadCollectionCover", async ({
 
   generateTypeTest({ type: "UploadCollectionCoverResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "__v": 1,
-		    "_id": 73607409,
-		    "access": {
-		      "draggable": true,
-		      "for": 2067190,
-		      "level": 4,
-		      "root": false,
-		    },
-		    "author": true,
-		    "count": 0,
-		    "cover": [
-		      "https://up.raindrop.io/collection/thumbs/736/074/09/1785804661102.png",
-		    ],
-		    "created": "2026-08-04T00:51:00.527Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "description": "",
-		    "expanded": true,
-		    "lastAction": "2026-08-04T00:51:00.527Z",
-		    "lastUpdate": "2026-08-04T00:51:01.540Z",
-		    "parent": null,
-		    "public": false,
-		    "slug": "upload-collection-cover",
-		    "sort": 0,
-		    "title": "uploadCollectionCover",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		    "view": "list",
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "__v": 1,
+        "_id": "<ID>",
+        "access": {
+          "draggable": true,
+          "for": "<ID>",
+          "level": 4,
+          "root": false,
+        },
+        "author": true,
+        "count": 0,
+        "cover": [
+          "https://up.raindrop.io/collection/thumbs/<ID>/<TIMESTAMP>.png",
+        ],
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "description": "",
+        "expanded": true,
+        "lastAction": "<TIMESTAMP>",
+        "lastUpdate": "<TIMESTAMP>",
+        "parent": null,
+        "public": false,
+        "slug": "upload-collection-cover",
+        "sort": 0,
+        "title": "uploadCollectionCover",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+        "view": "list",
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("mergeCollections", async ({
@@ -483,15 +483,15 @@ it("mergeCollections", async ({
 
   generateTypeTest({ type: "MergeCollectionsResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "ids": [
-		    73607410,
-		    73607411,
-		  ],
-		  "modified": 2,
-		  "result": true,
-		}
-	`);
+    {
+      "ids": [
+        "<ID>",
+        "<ID>",
+      ],
+      "modified": 2,
+      "result": true,
+    }
+  `);
 });
 
 it("removeAllEmptyCollections", async ({
@@ -526,29 +526,29 @@ it("getSystemCollectionStats", async ({ client, expect, generateTypeTest }) => {
 
   generateTypeTest({ type: "GetSystemCollectionStatsResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "items": [
-		    {
-		      "_id": 0,
-		      "count": 0,
-		    },
-		    {
-		      "_id": -1,
-		      "count": 0,
-		    },
-		    {
-		      "_id": -99,
-		      "count": 0,
-		    },
-		  ],
-		  "meta": {
-		    "_id": 2067190,
-		    "changedBookmarksDate": "2026-08-04T00:51:04.276Z",
-		    "pro": false,
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "items": [
+        {
+          "_id": 0,
+          "count": 0,
+        },
+        {
+          "_id": -1,
+          "count": 0,
+        },
+        {
+          "_id": -99,
+          "count": 0,
+        },
+      ],
+      "meta": {
+        "_id": "<ID>",
+        "changedBookmarksDate": "<TIMESTAMP>",
+        "pro": false,
+      },
+      "result": true,
+    }
+  `);
 });
 
 it.skip("getCollaborators");
@@ -571,12 +571,12 @@ it("shareCollection", async ({
 
   generateTypeTest({ type: "ShareCollectionResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "link": "https://app.raindrop.io/join/ca79c323-4d00-45ca-a84e-f509ce413242",
-		  "result": true,
-		  "token": "<REDACTED>",
-		}
-	`);
+    {
+      "link": "https://app.raindrop.io/join/<UUID>",
+      "result": true,
+      "token": "<REDACTED>",
+    }
+  `);
 });
 
 it.skip("unshareOrLeaveCollection");
