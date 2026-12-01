@@ -59,7 +59,7 @@ jobs:
 
       - name: Push generated client code if dependency update
         if: github.event_name == 'pull_request' && steps.generate.outputs.changed == 'true' && startsWith(github.head_ref, 'renovate/org.openapitools-openapi-generator-')
-        uses: iarekylew00t/verified-bot-commit@1ee4374942e5c5f814e9b3121d766cbe45cea360 # v2.3.6
+        uses: iarekylew00t/verified-bot-commit@3a1e72c2443cce5574f76a9b2bb36e355d667743 # v2.3.7
         with:
           token: ${{ steps.generate-token.outputs.token }}
           ref: ${{ github.head_ref }}
