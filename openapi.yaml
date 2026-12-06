@@ -1629,7 +1629,7 @@ components:
 
     GetFiltersResponse:
       type: object
-      required: [collectionId, created, result, tags, types]
+      required: [collectionId, created, domains, result, tags, types]
       additionalProperties:
         type: object
         required: [_id, count]
@@ -1645,6 +1645,16 @@ components:
         collectionId:
           type: integer
         created:
+          type: array
+          items:
+            type: object
+            required: [_id, count]
+            properties:
+              _id:
+                type: string
+              count:
+                type: integer
+        domains:
           type: array
           items:
             type: object
@@ -1805,11 +1815,14 @@ components:
 
     ImportHTMLBookmarkFileResponse:
       type: object
-      required: [result, items, count]
+      required: [result, _id, folders, count]
       properties:
         result:
           type: boolean
-        items:
+        _id:
+          type: string
+          format: uuid
+        folders:
           type: array
           items:
             $ref: "#/components/schemas/ImportHTMLBookmarkFileResponseItemFolder"
@@ -1830,74 +1843,25 @@ components:
 
     ImportHTMLBookmarkFileResponseItemFolder:
       type: object
-      required: [title, folders, bookmarks]
+      required: [type, _id, parent, title, count]
       properties:
+        type:
+          type: string
+        _id:
+          type: integer
+        parent:
+          type: integer
+          nullable: true
         title:
           type: string
-        folders:
-          type: array
-          items:
-            $ref: "#/components/schemas/ImportHTMLBookmarkFileResponseItemFolder"
-        bookmarks:
-          type: array
-          items:
-            $ref: "#/components/schemas/ImportHTMLBookmarkFileResponseItemBookmark"
+        count:
+          type: integer
         created:
           type: string
           format: date-time
         lastUpdate:
           type: string
           format: date-time
-
-    ImportHTMLBookmarkFileResponseItemBookmark:
-      type: object
-      required:
-        [
-          link,
-          title,
-          excerpt,
-          created,
-          lastUpdate,
-          tags,
-          note,
-          cover,
-          media,
-          important,
-        ]
-      properties:
-        link:
-          type: string
-          format: uri
-        title:
-          type: string
-        excerpt:
-          type: string
-        created:
-          type: string
-          format: date-time
-        lastUpdate:
-          type: string
-          format: date-time
-        tags:
-          type: array
-          items:
-            type: string
-        note:
-          type: string
-        cover:
-          type: string
-        media:
-          type: array
-          items:
-            type: object
-            required: [link]
-            properties:
-              link:
-                type: string
-        important:
-          type: boolean
-        highlights:
-          type: array # It should be always an empty array for imported bookmarks
 
     CreateRaindropRequest:
       type: object

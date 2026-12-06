@@ -23,6 +23,12 @@ it("getFilters", async ({
           "count": 3,
         },
       ],
+      "domains": [
+        {
+          "_id": "raindrop.io",
+          "count": 3,
+        },
+      ],
       "important": {
         "count": 1,
       },

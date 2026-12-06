@@ -6,7 +6,8 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **result** | **boolean** |  | [default to undefined]
-**items** | [**Array&lt;ImportHTMLBookmarkFileResponseItemFolder&gt;**](ImportHTMLBookmarkFileResponseItemFolder.md) |  | [default to undefined]
+**_id** | **string** |  | [default to undefined]
+**folders** | [**Array&lt;ImportHTMLBookmarkFileResponseItemFolder&gt;**](ImportHTMLBookmarkFileResponseItemFolder.md) |  | [default to undefined]
 **count** | [**ImportHTMLBookmarkFileResponseCount**](ImportHTMLBookmarkFileResponseCount.md) |  | [default to undefined]
 
 ## Example
@@ -16,7 +17,8 @@ import { ImportHTMLBookmarkFileResponse } from './api';
 
 const instance: ImportHTMLBookmarkFileResponse = {
     result,
-    items,
+    _id,
+    folders,
     count,
 };
 ```

@@ -252,6 +252,7 @@ export interface GetFiltersResponse {
     'result': boolean;
     'collectionId': number;
     'created': Array<GetFiltersResponseCreatedInner>;
+    'domains': Array<GetFiltersResponseCreatedInner>;
     'tags': Array<GetFiltersResponseCreatedInner>;
     'types': Array<GetFiltersResponseCreatedInner>;
 }
@@ -365,7 +366,8 @@ export interface Group {
 }
 export interface ImportHTMLBookmarkFileResponse {
     'result': boolean;
-    'items': Array<ImportHTMLBookmarkFileResponseItemFolder>;
+    '_id': string;
+    'folders': Array<ImportHTMLBookmarkFileResponseItemFolder>;
     'count': ImportHTMLBookmarkFileResponseCount;
 }
 export interface ImportHTMLBookmarkFileResponseCount {
@@ -375,23 +377,12 @@ export interface ImportHTMLBookmarkFileResponseCount {
     'highlights': number;
     'duplicates': number;
 }
-export interface ImportHTMLBookmarkFileResponseItemBookmark {
-    'link': string;
-    'title': string;
-    'excerpt': string;
-    'created': string;
-    'lastUpdate': string;
-    'tags': Array<string>;
-    'note': string;
-    'cover': string;
-    'media': Array<ParseURLResponseItemMediaInner>;
-    'important': boolean;
-    'highlights'?: Array<string>;
-}
 export interface ImportHTMLBookmarkFileResponseItemFolder {
+    'type': string;
+    '_id': number;
+    'parent': number | null;
     'title': string;
-    'folders': Array<ImportHTMLBookmarkFileResponseItemFolder>;
-    'bookmarks': Array<ImportHTMLBookmarkFileResponseItemBookmark>;
+    'count': number;
     'created'?: string;
     'lastUpdate'?: string;
 }
