@@ -13,14 +13,20 @@ const NUMERIC_ID_KEYS = new Set([
 
 const ISO_TIMESTAMP_RE =
   /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
+
 const OBJECT_ID_RE = /^[0-9a-f]{24}$/;
+
 const YEAR_MONTH_RE = /^\d{4}-\d{2}$/;
+
 const SHARE_LINK_UUID_RE =
   /^(https:\/\/app\.raindrop\.io\/join\/)[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 const THUMBS_URL_RE =
   /^(https:\/\/up\.raindrop\.io\/(?:collection|raindrop)\/thumbs\/)(?:\d+\/)+\d+(\.[a-z0-9]+)$/i;
+
 const FILE_LINK_URL_RE =
   /^(https:\/\/api\.raindrop\.io\/v2\/raindrop\/)\d+(\/file(?:\?.*)?)$/i;
+
 const RENDER_FILE_URL_RE =
   /^(https:\/\/rdl\.ink\/render\/https%3A%2F%2Fup\.raindrop\.io%2Fraindrop%2Ffiles%2F)(?:\d+%2F)+([^%/?#]+)$/i;
 
