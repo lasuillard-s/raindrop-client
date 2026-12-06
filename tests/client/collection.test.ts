@@ -41,19 +41,22 @@ describe("collection.getCollectionTree", () => {
     const tree = await client.collection.getCollectionTree();
     const visits: string[] = [];
     tree.traverse((node) => {
-      visits.push(`${node.data?._id || null}: ${node.data?.title || "root"}`);
+      if (node.data) {
+        expect(node.data._id).toBeTypeOf("number");
+      }
+      visits.push(node.data?.title || "root");
     });
 
     expect(visits).toHaveLength(7);
     expect(visits).toMatchInlineSnapshot(`
 			[
-			  "null: root",
-			  "73607415: A",
-			  "73607416: A1",
-			  "73607417: B",
-			  "73607418: B1",
-			  "73607419: B2",
-			  "73607420: C",
+			  "root",
+			  "A",
+			  "A1",
+			  "B",
+			  "B1",
+			  "B2",
+			  "C",
 			]
 		`);
   });

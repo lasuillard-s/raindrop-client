@@ -15,50 +15,50 @@ it("createRaindrop", async ({ client, expect, generateTypeTest }) => {
 
   generateTypeTest({ type: "CreateRaindropResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "__v": 0,
-		    "_id": 1809459466,
-		    "collection": {
-		      "$id": -1,
-		      "$ref": "collections",
-		      "oid": -1,
-		    },
-		    "collectionId": -1,
-		    "cover": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
-		    "created": "2026-08-04T00:50:31.603Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "avatar": "",
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "domain": "raindrop.io",
-		    "excerpt": "",
-		    "lastUpdate": "2026-08-04T00:50:31.603Z",
-		    "link": "https://raindrop.io",
-		    "media": [
-		      {
-		        "link": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
-		        "type": "image",
-		      },
-		    ],
-		    "note": "",
-		    "removed": false,
-		    "sort": 1809459466,
-		    "tags": [
-		      "createRaindrop",
-		    ],
-		    "title": "https://raindrop.io",
-		    "type": "link",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "__v": 0,
+        "_id": "<ID>",
+        "collection": {
+          "$id": -1,
+          "$ref": "collections",
+          "oid": -1,
+        },
+        "collectionId": -1,
+        "cover": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "avatar": "",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "domain": "raindrop.io",
+        "excerpt": "",
+        "lastUpdate": "<TIMESTAMP>",
+        "link": "https://raindrop.io",
+        "media": [
+          {
+            "link": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
+            "type": "image",
+          },
+        ],
+        "note": "",
+        "removed": false,
+        "sort": "<ID>",
+        "tags": [
+          "createRaindrop",
+        ],
+        "title": "https://raindrop.io",
+        "type": "link",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("getRaindrop", async ({ setupTools, client, expect, generateTypeTest }) => {
@@ -76,65 +76,65 @@ it("getRaindrop", async ({ setupTools, client, expect, generateTypeTest }) => {
 
   generateTypeTest({ type: "GetRaindropResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "author": true,
-		  "item": {
-		    "_id": 1809459467,
-		    "collection": {
-		      "$id": -1,
-		      "$ref": "collections",
-		      "oid": -1,
-		    },
-		    "collectionId": -1,
-		    "cover": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
-		    "created": "2026-08-04T00:50:32.018Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "avatar": "",
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "domain": "raindrop.io",
-		    "excerpt": "",
-		    "highlights": [
-		      {
-		        "_id": "6a7137586fae3e83cf626ad3",
-		        "created": "2026-08-04T00:50:32.018Z",
-		        "creatorRef": {
-		          "_id": 2067190,
-		          "avatar": "",
-		          "email": "",
-		          "name": "miyil99106",
-		        },
-		        "lastUpdate": "2026-08-04T00:50:32.018Z",
-		        "note": "",
-		        "text": "ignore",
-		      },
-		    ],
-		    "lastUpdate": "2026-08-04T00:50:32.018Z",
-		    "link": "https://raindrop.io",
-		    "media": [
-		      {
-		        "link": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
-		        "type": "image",
-		      },
-		    ],
-		    "note": "",
-		    "removed": false,
-		    "sort": 1809459467,
-		    "tags": [
-		      "getRaindrop",
-		    ],
-		    "title": "getRaindrop",
-		    "type": "link",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "author": true,
+      "item": {
+        "_id": "<ID>",
+        "collection": {
+          "$id": -1,
+          "$ref": "collections",
+          "oid": -1,
+        },
+        "collectionId": -1,
+        "cover": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "avatar": "",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "domain": "raindrop.io",
+        "excerpt": "",
+        "highlights": [
+          {
+            "_id": "<OBJECT_ID>",
+            "created": "<TIMESTAMP>",
+            "creatorRef": {
+              "_id": "<ID>",
+              "avatar": "",
+              "email": "",
+              "name": "<NAME>",
+            },
+            "lastUpdate": "<TIMESTAMP>",
+            "note": "",
+            "text": "ignore",
+          },
+        ],
+        "lastUpdate": "<TIMESTAMP>",
+        "link": "https://raindrop.io",
+        "media": [
+          {
+            "link": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
+            "type": "image",
+          },
+        ],
+        "note": "",
+        "removed": false,
+        "sort": "<ID>",
+        "tags": [
+          "getRaindrop",
+        ],
+        "title": "getRaindrop",
+        "type": "link",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("updateRaindrop", async ({
@@ -153,55 +153,55 @@ it("updateRaindrop", async ({
 
   generateTypeTest({ type: "UpdateRaindropResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "__v": 1,
-		    "_id": 1809459469,
-		    "collection": {
-		      "$id": -1,
-		      "$ref": "collections",
-		      "oid": -1,
-		    },
-		    "collectionId": -1,
-		    "cover": "",
-		    "created": "2026-08-04T00:50:32.797Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "avatar": "",
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "domain": "raindrop.io",
-		    "excerpt": "updateRaindrop",
-		    "highlights": [
-		      {
-		        "_id": "6a713759ac9e1cc6f43441fc",
-		        "created": "2026-08-04T00:50:33.196Z",
-		        "creatorRef": 2067190,
-		        "lastUpdate": "2026-08-04T00:50:33.197Z",
-		        "note": "",
-		        "text": "ignore",
-		      },
-		    ],
-		    "lastUpdate": "2026-08-04T00:50:33.196Z",
-		    "link": "https://raindrop.io",
-		    "media": [],
-		    "note": "",
-		    "removed": false,
-		    "sort": 1809459469,
-		    "tags": [
-		      "updateRaindrop",
-		    ],
-		    "title": "updateRaindrop",
-		    "type": "link",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "__v": 1,
+        "_id": "<ID>",
+        "collection": {
+          "$id": -1,
+          "$ref": "collections",
+          "oid": -1,
+        },
+        "collectionId": -1,
+        "cover": "",
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "avatar": "",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "domain": "raindrop.io",
+        "excerpt": "updateRaindrop",
+        "highlights": [
+          {
+            "_id": "<OBJECT_ID>",
+            "created": "<TIMESTAMP>",
+            "creatorRef": "<ID>",
+            "lastUpdate": "<TIMESTAMP>",
+            "note": "",
+            "text": "ignore",
+          },
+        ],
+        "lastUpdate": "<TIMESTAMP>",
+        "link": "https://raindrop.io",
+        "media": [],
+        "note": "",
+        "removed": false,
+        "sort": "<ID>",
+        "tags": [
+          "updateRaindrop",
+        ],
+        "title": "updateRaindrop",
+        "type": "link",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("removeRaindrop", async ({
@@ -216,43 +216,43 @@ it("removeRaindrop", async ({
 
   generateTypeTest({ type: "RemoveRaindropResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "_id": 1809459473,
-		    "collection": {
-		      "$id": -99,
-		      "$ref": "collections",
-		      "oid": -99,
-		    },
-		    "collectionId": -99,
-		    "cover": "",
-		    "created": "2026-08-04T00:50:33.597Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "avatar": "",
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "domain": "raindrop.io",
-		    "excerpt": "",
-		    "lastUpdate": "2026-08-04T00:50:33.992Z",
-		    "link": "https://raindrop.io",
-		    "media": [],
-		    "note": "",
-		    "order": 0,
-		    "removed": true,
-		    "sort": 1809459473,
-		    "tags": [],
-		    "title": "removeRaindrop",
-		    "type": "link",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "_id": "<ID>",
+        "collection": {
+          "$id": -99,
+          "$ref": "collections",
+          "oid": -99,
+        },
+        "collectionId": -99,
+        "cover": "",
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "avatar": "",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "domain": "raindrop.io",
+        "excerpt": "",
+        "lastUpdate": "<TIMESTAMP>",
+        "link": "https://raindrop.io",
+        "media": [],
+        "note": "",
+        "order": 0,
+        "removed": true,
+        "sort": "<ID>",
+        "tags": [],
+        "title": "removeRaindrop",
+        "type": "link",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("uploadFile", async ({ client, expect, generateTypeTest }) => {
@@ -267,48 +267,48 @@ it("uploadFile", async ({ client, expect, generateTypeTest }) => {
 
   generateTypeTest({ type: "UploadFileResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "__v": 0,
-		    "_id": 1809459476,
-		    "collection": {
-		      "$id": -1,
-		      "$ref": "collections",
-		      "oid": -1,
-		    },
-		    "collectionId": -1,
-		    "cover": "https://rdl.ink/render/https%3A%2F%2Fup.raindrop.io%2Fraindrop%2Ffiles%2F180%2F945%2F947%2F6%2Fcover.png",
-		    "created": "2026-08-04T00:50:34.485Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "avatar": "",
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "domain": "up.raindrop.io",
-		    "excerpt": "",
-		    "file": {
-		      "name": "cover.png",
-		      "size": 111258,
-		      "type": "image/png",
-		    },
-		    "lastUpdate": "2026-08-04T00:50:34.897Z",
-		    "link": "https://api.raindrop.io/v2/raindrop/1809459476/file?type=image/png",
-		    "media": [],
-		    "note": "",
-		    "removed": false,
-		    "sort": 1809459476,
-		    "tags": [],
-		    "title": "cover.png",
-		    "type": "image",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "__v": 0,
+        "_id": "<ID>",
+        "collection": {
+          "$id": -1,
+          "$ref": "collections",
+          "oid": -1,
+        },
+        "collectionId": -1,
+        "cover": "https://rdl.ink/render/https%3A%2F%2Fup.raindrop.io%2Fraindrop%2Ffiles%2F<ID>%2Fcover.png",
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "avatar": "",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "domain": "up.raindrop.io",
+        "excerpt": "",
+        "file": {
+          "name": "cover.png",
+          "size": 111258,
+          "type": "image/png",
+        },
+        "lastUpdate": "<TIMESTAMP>",
+        "link": "https://api.raindrop.io/v2/raindrop/<ID>/file?type=image/png",
+        "media": [],
+        "note": "",
+        "removed": false,
+        "sort": "<ID>",
+        "tags": [],
+        "title": "cover.png",
+        "type": "image",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+      },
+      "result": true,
+    }
+  `);
 });
 
 it("uploadRaindropCover", async ({
@@ -333,48 +333,48 @@ it("uploadRaindropCover", async ({
 
   generateTypeTest({ type: "UploadRaindropCoverResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "item": {
-		    "__v": 1,
-		    "_id": 1809459481,
-		    "collection": {
-		      "$id": -1,
-		      "$ref": "collections",
-		      "oid": -1,
-		    },
-		    "collectionId": -1,
-		    "cover": "https://up.raindrop.io/raindrop/thumbs/180/945/948/1/1785804635872.png",
-		    "created": "2026-08-04T00:50:35.337Z",
-		    "creatorRef": {
-		      "_id": 2067190,
-		      "avatar": "",
-		      "email": "",
-		      "name": "miyil99106",
-		    },
-		    "domain": "raindrop.io",
-		    "excerpt": "",
-		    "lastUpdate": "2026-08-04T00:50:36.305Z",
-		    "link": "https://raindrop.io",
-		    "media": [
-		      {
-		        "link": "https://up.raindrop.io/raindrop/thumbs/180/945/948/1/1785804635872.png",
-		        "type": "image",
-		      },
-		    ],
-		    "note": "",
-		    "removed": false,
-		    "sort": 1809459481,
-		    "tags": [],
-		    "title": "uploadRaindropCover",
-		    "type": "link",
-		    "user": {
-		      "$id": 2067190,
-		      "$ref": "users",
-		    },
-		  },
-		  "result": true,
-		}
-	`);
+    {
+      "item": {
+        "__v": 1,
+        "_id": "<ID>",
+        "collection": {
+          "$id": -1,
+          "$ref": "collections",
+          "oid": -1,
+        },
+        "collectionId": -1,
+        "cover": "https://up.raindrop.io/raindrop/thumbs/<ID>/<TIMESTAMP>.png",
+        "created": "<TIMESTAMP>",
+        "creatorRef": {
+          "_id": "<ID>",
+          "avatar": "",
+          "email": "",
+          "name": "<NAME>",
+        },
+        "domain": "raindrop.io",
+        "excerpt": "",
+        "lastUpdate": "<TIMESTAMP>",
+        "link": "https://raindrop.io",
+        "media": [
+          {
+            "link": "https://up.raindrop.io/raindrop/thumbs/<ID>/<TIMESTAMP>.png",
+            "type": "image",
+          },
+        ],
+        "note": "",
+        "removed": false,
+        "sort": "<ID>",
+        "tags": [],
+        "title": "uploadRaindropCover",
+        "type": "link",
+        "user": {
+          "$id": "<ID>",
+          "$ref": "users",
+        },
+      },
+      "result": true,
+    }
+  `);
 });
 
 // ? Pro feature
@@ -402,113 +402,113 @@ it("getRaindrops", async ({ setupTools, client, expect, generateTypeTest }) => {
 
   generateTypeTest({ type: "GetRaindropsResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "collectionId": 73607392,
-		  "count": 3,
-		  "items": [
-		    {
-		      "_id": 1809459493,
-		      "collection": {
-		        "$id": 73607392,
-		        "$ref": "collections",
-		        "oid": 73607392,
-		      },
-		      "collectionId": 73607392,
-		      "cover": "",
-		      "created": "2026-08-04T00:50:38.080Z",
-		      "creatorRef": {
-		        "_id": 2067190,
-		        "avatar": "",
-		        "email": "",
-		        "name": "miyil99106",
-		      },
-		      "domain": "raindrop.io",
-		      "excerpt": "",
-		      "highlights": [],
-		      "lastUpdate": "2026-08-04T00:50:38.080Z",
-		      "link": "https://raindrop.io",
-		      "media": [],
-		      "note": "",
-		      "removed": false,
-		      "sort": 1809459493,
-		      "tags": [],
-		      "title": "getRaindrops",
-		      "type": "link",
-		      "user": {
-		        "$id": 2067190,
-		        "$ref": "users",
-		      },
-		    },
-		    {
-		      "_id": 1809459490,
-		      "collection": {
-		        "$id": 73607392,
-		        "$ref": "collections",
-		        "oid": 73607392,
-		      },
-		      "collectionId": 73607392,
-		      "cover": "",
-		      "created": "2026-08-04T00:50:37.702Z",
-		      "creatorRef": {
-		        "_id": 2067190,
-		        "avatar": "",
-		        "email": "",
-		        "name": "miyil99106",
-		      },
-		      "domain": "raindrop.io",
-		      "excerpt": "",
-		      "highlights": [],
-		      "lastUpdate": "2026-08-04T00:50:37.702Z",
-		      "link": "https://raindrop.io",
-		      "media": [],
-		      "note": "",
-		      "removed": false,
-		      "sort": 1809459490,
-		      "tags": [],
-		      "title": "getRaindrops",
-		      "type": "link",
-		      "user": {
-		        "$id": 2067190,
-		        "$ref": "users",
-		      },
-		    },
-		    {
-		      "_id": 1809459488,
-		      "collection": {
-		        "$id": 73607392,
-		        "$ref": "collections",
-		        "oid": 73607392,
-		      },
-		      "collectionId": 73607392,
-		      "cover": "",
-		      "created": "2026-08-04T00:50:37.265Z",
-		      "creatorRef": {
-		        "_id": 2067190,
-		        "avatar": "",
-		        "email": "",
-		        "name": "miyil99106",
-		      },
-		      "domain": "raindrop.io",
-		      "excerpt": "",
-		      "highlights": [],
-		      "lastUpdate": "2026-08-04T00:50:37.265Z",
-		      "link": "https://raindrop.io",
-		      "media": [],
-		      "note": "",
-		      "removed": false,
-		      "sort": 1809459488,
-		      "tags": [],
-		      "title": "getRaindrops",
-		      "type": "link",
-		      "user": {
-		        "$id": 2067190,
-		        "$ref": "users",
-		      },
-		    },
-		  ],
-		  "result": true,
-		}
-	`);
+    {
+      "collectionId": "<ID>",
+      "count": 3,
+      "items": [
+        {
+          "_id": "<ID>",
+          "collection": {
+            "$id": "<ID>",
+            "$ref": "collections",
+            "oid": "<ID>",
+          },
+          "collectionId": "<ID>",
+          "cover": "",
+          "created": "<TIMESTAMP>",
+          "creatorRef": {
+            "_id": "<ID>",
+            "avatar": "",
+            "email": "",
+            "name": "<NAME>",
+          },
+          "domain": "raindrop.io",
+          "excerpt": "",
+          "highlights": [],
+          "lastUpdate": "<TIMESTAMP>",
+          "link": "https://raindrop.io",
+          "media": [],
+          "note": "",
+          "removed": false,
+          "sort": "<ID>",
+          "tags": [],
+          "title": "getRaindrops",
+          "type": "link",
+          "user": {
+            "$id": "<ID>",
+            "$ref": "users",
+          },
+        },
+        {
+          "_id": "<ID>",
+          "collection": {
+            "$id": "<ID>",
+            "$ref": "collections",
+            "oid": "<ID>",
+          },
+          "collectionId": "<ID>",
+          "cover": "",
+          "created": "<TIMESTAMP>",
+          "creatorRef": {
+            "_id": "<ID>",
+            "avatar": "",
+            "email": "",
+            "name": "<NAME>",
+          },
+          "domain": "raindrop.io",
+          "excerpt": "",
+          "highlights": [],
+          "lastUpdate": "<TIMESTAMP>",
+          "link": "https://raindrop.io",
+          "media": [],
+          "note": "",
+          "removed": false,
+          "sort": "<ID>",
+          "tags": [],
+          "title": "getRaindrops",
+          "type": "link",
+          "user": {
+            "$id": "<ID>",
+            "$ref": "users",
+          },
+        },
+        {
+          "_id": "<ID>",
+          "collection": {
+            "$id": "<ID>",
+            "$ref": "collections",
+            "oid": "<ID>",
+          },
+          "collectionId": "<ID>",
+          "cover": "",
+          "created": "<TIMESTAMP>",
+          "creatorRef": {
+            "_id": "<ID>",
+            "avatar": "",
+            "email": "",
+            "name": "<NAME>",
+          },
+          "domain": "raindrop.io",
+          "excerpt": "",
+          "highlights": [],
+          "lastUpdate": "<TIMESTAMP>",
+          "link": "https://raindrop.io",
+          "media": [],
+          "note": "",
+          "removed": false,
+          "sort": "<ID>",
+          "tags": [],
+          "title": "getRaindrops",
+          "type": "link",
+          "user": {
+            "$id": "<ID>",
+            "$ref": "users",
+          },
+        },
+      ],
+      "result": true,
+    }
+  `);
 });
 
 it("updateRaindrops", async ({
@@ -583,46 +583,46 @@ it("createRaindrops", async ({ client, expect, generateTypeTest }) => {
 
   generateTypeTest({ type: "CreateRaindropsResponse" });
   expect(response.data).toMatchInlineSnapshot(`
-		{
-		  "items": [
-		    {
-		      "__v": 0,
-		      "_id": 1809459508,
-		      "collection": {
-		        "$id": -1,
-		        "$ref": "collections",
-		        "oid": -1,
-		      },
-		      "collectionId": -1,
-		      "cover": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
-		      "created": "2026-08-04T00:50:41.573Z",
-		      "creatorRef": 2067190,
-		      "domain": "raindrop.io",
-		      "excerpt": "",
-		      "highlights": [],
-		      "lastUpdate": "2026-08-04T00:50:41.573Z",
-		      "link": "https://raindrop.io",
-		      "media": [
-		        {
-		          "link": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
-		          "type": "image",
-		        },
-		      ],
-		      "note": "",
-		      "removed": false,
-		      "sort": 1809459508,
-		      "tags": [
-		        "createRaindrops",
-		      ],
-		      "title": "https://raindrop.io",
-		      "type": "link",
-		      "user": {
-		        "$id": 2067190,
-		        "$ref": "users",
-		      },
-		    },
-		  ],
-		  "result": true,
-		}
-	`);
+    {
+      "items": [
+        {
+          "__v": 0,
+          "_id": "<ID>",
+          "collection": {
+            "$id": -1,
+            "$ref": "collections",
+            "oid": -1,
+          },
+          "collectionId": -1,
+          "cover": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
+          "created": "<TIMESTAMP>",
+          "creatorRef": "<ID>",
+          "domain": "raindrop.io",
+          "excerpt": "",
+          "highlights": [],
+          "lastUpdate": "<TIMESTAMP>",
+          "link": "https://raindrop.io",
+          "media": [
+            {
+              "link": "https://t3.ftcdn.net/jpg/00/92/53/56/360_F_92535664_IvFsQeHjBzfE6sD4VHdO8u5OHUSc6yHF.jpg",
+              "type": "image",
+            },
+          ],
+          "note": "",
+          "removed": false,
+          "sort": "<ID>",
+          "tags": [
+            "createRaindrops",
+          ],
+          "title": "https://raindrop.io",
+          "type": "link",
+          "user": {
+            "$id": "<ID>",
+            "$ref": "users",
+          },
+        },
+      ],
+      "result": true,
+    }
+  `);
 });

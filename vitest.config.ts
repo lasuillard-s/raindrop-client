@@ -35,6 +35,7 @@ export default defineConfig({
       reporter: ["text", "clover", "html"],
     },
     setupFiles: ["tests/setup.ts"],
+    snapshotSerializers: ["tests/_helpers/snapshotSerializer.ts"],
     typecheck: {
       // Run explicitly (`--typecheck`, `--typecheck.only`)
       enabled: false,
