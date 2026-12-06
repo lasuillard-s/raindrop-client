@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **result** | **boolean** |  | [default to undefined]
 **collectionId** | **number** |  | [default to undefined]
 **created** | [**Array&lt;GetFiltersResponseCreatedInner&gt;**](GetFiltersResponseCreatedInner.md) |  | [default to undefined]
+**domains** | [**Array&lt;GetFiltersResponseCreatedInner&gt;**](GetFiltersResponseCreatedInner.md) |  | [default to undefined]
 **tags** | [**Array&lt;GetFiltersResponseCreatedInner&gt;**](GetFiltersResponseCreatedInner.md) |  | [default to undefined]
 **types** | [**Array&lt;GetFiltersResponseCreatedInner&gt;**](GetFiltersResponseCreatedInner.md) |  | [default to undefined]
 
@@ -20,6 +21,7 @@ const instance: GetFiltersResponse = {
     result,
     collectionId,
     created,
+    domains,
     tags,
     types,
 };

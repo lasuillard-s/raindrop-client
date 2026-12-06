@@ -55,7 +55,6 @@ docs/HighlightApi.md
 docs/ImportApi.md
 docs/ImportHTMLBookmarkFileResponse.md
 docs/ImportHTMLBookmarkFileResponseCount.md
-docs/ImportHTMLBookmarkFileResponseItemBookmark.md
 docs/ImportHTMLBookmarkFileResponseItemFolder.md
 docs/MergeCollectionsRequest.md
 docs/MergeCollectionsResponse.md

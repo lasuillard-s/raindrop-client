@@ -436,9 +436,10 @@ it("uploadCollectionCover", async ({
           "root": false,
         },
         "author": true,
+        "color": "#cc0000",
         "count": 0,
         "cover": [
-          "https://up.raindrop.io/collection/thumbs/<ID>/<TIMESTAMP>.png",
+          "https://up.raindrop.io/collection/thumbs/<ID>/<TIMESTAMP>.webp",
         ],
         "created": "<TIMESTAMP>",
         "creatorRef": {

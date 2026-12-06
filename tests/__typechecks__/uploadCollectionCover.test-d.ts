@@ -5,7 +5,7 @@ it("uploadCollectionCover", () => {
   assertType<UploadCollectionCoverResponse>({
     result: true,
     item: {
-      _id: 73607409,
+      _id: 77961330,
       title: "uploadCollectionCover",
       description: "",
       slug: "upload-collection-cover",
@@ -16,13 +16,14 @@ it("uploadCollectionCover", () => {
       view: "list",
       count: 0,
       cover: [
-        "https://up.raindrop.io/collection/thumbs/736/074/09/1785804661102.png",
+        "https://up.raindrop.io/collection/thumbs/779/613/30/1796528759880.webp",
       ],
       sort: 0,
       expanded: true,
-      lastAction: "2026-08-04T00:51:00.527Z",
-      created: "2026-08-04T00:51:00.527Z",
-      lastUpdate: "2026-08-04T00:51:01.540Z",
+      lastAction: "2026-12-06T03:45:59.334Z",
+      created: "2026-12-06T03:45:59.334Z",
+      lastUpdate: "2026-12-06T03:46:00.601Z",
+      color: "#cc0000",
       __v: 1,
       access: { for: 2067190, level: 4, root: false, draggable: true },
       author: true,

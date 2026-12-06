@@ -5,9 +5,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**type** | **string** |  | [default to undefined]
+**_id** | **number** |  | [default to undefined]
+**parent** | **number** |  | [default to undefined]
 **title** | **string** |  | [default to undefined]
-**folders** | [**Array&lt;ImportHTMLBookmarkFileResponseItemFolder&gt;**](ImportHTMLBookmarkFileResponseItemFolder.md) |  | [default to undefined]
-**bookmarks** | [**Array&lt;ImportHTMLBookmarkFileResponseItemBookmark&gt;**](ImportHTMLBookmarkFileResponseItemBookmark.md) |  | [default to undefined]
+**count** | **number** |  | [default to undefined]
 **created** | **string** |  | [optional] [default to undefined]
 **lastUpdate** | **string** |  | [optional] [default to undefined]
 
@@ -17,9 +19,11 @@ Name | Type | Description | Notes
 import { ImportHTMLBookmarkFileResponseItemFolder } from './api';
 
 const instance: ImportHTMLBookmarkFileResponseItemFolder = {
+    type,
+    _id,
+    parent,
     title,
-    folders,
-    bookmarks,
+    count,
     created,
     lastUpdate,
 };
