@@ -14,6 +14,7 @@ describe("raindrop.getAllRaindrops", () => {
       pageSize: 1,
     });
     expect(result.length).toBe(3);
+    expect(new Set(result.map(({ _id }) => _id)).size).toBe(3);
     expect(result).toMatchInlineSnapshot(`
       [
         {
