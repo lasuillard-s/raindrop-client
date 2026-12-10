@@ -9,7 +9,7 @@ type Use<T> = (resource: T) => Promise<void>;
 // biome-ignore lint/correctness/noEmptyPattern: PASS
 export async function axiosInstance({}, use: Use<AxiosInstance>) {
   const instance = axios.create(
-    process.env.RAINDROP_CLIENT_REFRESH_RECORDINGS === "true"
+    process.env.__RAINDROP_CLIENT_REFRESH_RECORDINGS === "true"
       ? {}
       : { validateStatus: () => true },
   );

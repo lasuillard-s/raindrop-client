@@ -37,7 +37,7 @@ jobs:
         id: refresh
         env:
           __RAINDROP_CLIENT_TEST_API_TOKEN: ${{ secrets.__RAINDROP_CLIENT_TEST_API_TOKEN }}
-          RAINDROP_CLIENT_REFRESH_RECORDINGS: "true"
+          __RAINDROP_CLIENT_REFRESH_RECORDINGS: "true"
         run: |
           if [ -z "$__RAINDROP_CLIENT_TEST_API_TOKEN" ]; then
             echo '::error::__RAINDROP_CLIENT_TEST_API_TOKEN is not set'
@@ -71,7 +71,7 @@ jobs:
           # Key in the body of the issue to find the issue created by this workflow
           FINGERPRINT: "api-drift-detection:HVqRVovW6tqXX4HfQ8LLI9A71JRvnR79"
         run: |
-          body_file="$RUNNER_TEMP/api-drift-issue.md"
+          body_file="${RUNNER_TEMP}/api-drift-issue.md"
           echo "Type tests failed after refreshing the API recordings. See [run attempt ${GITHUB_RUN_ATTEMPT}](${RUN_URL}) for details." > "$body_file"
 
           existing_issue_number="$(gh issue list --search "is:open in:body ${FINGERPRINT}" --json number --jq '.[0].number // empty')"
