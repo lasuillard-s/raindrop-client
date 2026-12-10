@@ -26,7 +26,7 @@ export default defineConfig({
     reporters: ["default", "junit", "html"],
     // NOTE: outputFile should passed to CLI to avoid report being overwritten
     coverage: {
-      include: ["src/**"],
+      include: ["src/**/*.ts"],
       exclude: [
         "src/**/__mocks__/*",
         "src/**/*.d.ts",
