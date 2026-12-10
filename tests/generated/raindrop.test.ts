@@ -343,7 +343,7 @@ it("uploadRaindropCover", async ({
           "oid": -1,
         },
         "collectionId": -1,
-        "cover": "https://up.raindrop.io/raindrop/thumbs/<ID>/<TIMESTAMP>.png",
+        "cover": "https://up.raindrop.io/raindrop/thumbs/<ID>/<TIMESTAMP>.webp",
         "created": "<TIMESTAMP>",
         "creatorRef": {
           "_id": "<ID>",
@@ -357,7 +357,7 @@ it("uploadRaindropCover", async ({
         "link": "https://raindrop.io",
         "media": [
           {
-            "link": "https://up.raindrop.io/raindrop/thumbs/<ID>/<TIMESTAMP>.png",
+            "link": "https://up.raindrop.io/raindrop/thumbs/<ID>/<TIMESTAMP>.webp",
             "type": "image",
           },
         ],

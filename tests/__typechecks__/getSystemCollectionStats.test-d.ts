@@ -11,7 +11,7 @@ it("getSystemCollectionStats", () => {
     ],
     meta: {
       _id: 2067190,
-      changedBookmarksDate: "2026-08-04T00:51:04.276Z",
+      changedBookmarksDate: "2026-12-10T07:02:45.611Z",
       pro: false,
     },
   });

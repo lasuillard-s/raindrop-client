@@ -71,7 +71,7 @@ it("importHTMLBookmarkFile", async ({ client, expect, generateTypeTest }) => {
   generateTypeTest({ type: "ImportHTMLBookmarkFileResponse" });
   expect(response.data).toMatchInlineSnapshot(`
     {
-      "_id": "133e3d8c-e5fe-4ad4-9252-d1d243f87a7b",
+      "_id": "4d14cf53-1362-454b-853c-b70708ff6c0f",
       "count": {
         "bookmarks": 8,
         "duplicates": 0,

@@ -78,7 +78,7 @@ it("getRootCollections", async ({
           "parent": null,
           "public": false,
           "slug": "get-root-collections",
-          "sort": 0,
+          "sort": 1,
           "title": "getRootCollections",
           "user": {
             "$id": "<ID>",

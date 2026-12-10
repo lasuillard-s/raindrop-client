@@ -5,7 +5,7 @@ it("updateCollection", () => {
   assertType<UpdateCollectionResponse>({
     result: true,
     item: {
-      _id: 73607405,
+      _id: 78088687,
       title: "updatedCollection",
       description: "",
       slug: "updated-collection",
@@ -18,9 +18,9 @@ it("updateCollection", () => {
       cover: [],
       sort: 0,
       expanded: true,
-      lastAction: "2026-08-04T00:50:58.365Z",
-      created: "2026-08-04T00:50:58.365Z",
-      lastUpdate: "2026-08-04T00:50:58.825Z",
+      lastAction: "2026-12-10T07:02:39.899Z",
+      created: "2026-12-10T07:02:39.899Z",
+      lastUpdate: "2026-12-10T07:02:40.325Z",
       access: { for: 2067190, level: 4, root: false, draggable: true },
       author: true,
     },

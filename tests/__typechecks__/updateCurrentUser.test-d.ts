@@ -7,9 +7,9 @@ it("updateCurrentUser", () => {
     user: {
       tfa: { enabled: false },
       files: {
-        used: 0,
+        used: 111258,
         size: 100000000,
-        lastCheckPoint: "2026-07-27T02:36:16.268Z",
+        lastCheckPoint: "2026-12-10T07:02:58.066Z",
       },
       _id: 2067190,
       fullName: "miyil99106",
@@ -20,10 +20,10 @@ it("updateCurrentUser", () => {
       groups: [
         { title: "raindrop-client", hidden: false, sort: 0, collections: [] },
       ],
-      lastAction: "2026-08-04T00:51:39.326Z",
-      lastVisit: "2026-08-04T00:44:09.054Z",
+      lastAction: "2026-12-10T07:03:30.542Z",
+      lastVisit: "2026-12-10T07:03:33.624Z",
       registered: "2024-04-21T06:46:01.480Z",
-      lastUpdate: "2026-08-04T00:51:39.326Z",
+      lastUpdate: "2026-12-10T07:03:33.637Z",
       config: {
         default_collection_view: "list",
         raindrops_hide: [
@@ -45,6 +45,12 @@ it("updateCurrentUser", () => {
         ai_suggestions: true,
         filters_hide: false,
         ai_assistant: true,
+        nav_counts: true,
+        nav_highlights: true,
+        nav_important: true,
+        nav_reminder: true,
+        raindrops_group: true,
+        raindrops_nested: true,
       },
       emailConfirmed: true,
       password: true,
@@ -52,9 +58,9 @@ it("updateCurrentUser", () => {
     item: {
       tfa: { enabled: false },
       files: {
-        used: 0,
+        used: 111258,
         size: 100000000,
-        lastCheckPoint: "2026-07-27T02:36:16.268Z",
+        lastCheckPoint: "2026-12-10T07:02:58.066Z",
       },
       _id: 2067190,
       fullName: "miyil99106",
@@ -65,10 +71,10 @@ it("updateCurrentUser", () => {
       groups: [
         { title: "raindrop-client", hidden: false, sort: 0, collections: [] },
       ],
-      lastAction: "2026-08-04T00:51:39.326Z",
-      lastVisit: "2026-08-04T00:44:09.054Z",
+      lastAction: "2026-12-10T07:03:30.542Z",
+      lastVisit: "2026-12-10T07:03:33.624Z",
       registered: "2024-04-21T06:46:01.480Z",
-      lastUpdate: "2026-08-04T00:51:39.326Z",
+      lastUpdate: "2026-12-10T07:03:33.637Z",
       config: {
         default_collection_view: "list",
         raindrops_hide: [
@@ -90,6 +96,12 @@ it("updateCurrentUser", () => {
         ai_suggestions: true,
         filters_hide: false,
         ai_assistant: true,
+        nav_counts: true,
+        nav_highlights: true,
+        nav_important: true,
+        nav_reminder: true,
+        raindrops_group: true,
+        raindrops_nested: true,
       },
       emailConfirmed: true,
       password: true,
