@@ -577,9 +577,28 @@ export interface UpdateCollectionResponse {
     'result': boolean;
     'item': Collection;
 }
+export interface UpdateCurrentUserConfig {
+    'broken_level': string;
+    'font_color'?: string;
+    'font_size': number;
+    'lang'?: string;
+    'last_collection': number;
+    'raindrops_buttons'?: Array<string>;
+    'raindrops_hide'?: Array<string>;
+    'raindrops_search_by_score'?: boolean;
+    'raindrops_search_incollection'?: boolean;
+    'raindrops_sort': string;
+    'default_collection_view'?: string;
+    'nested_view_legacy'?: boolean;
+    'add_default_collection'?: number;
+    'acknowledge'?: Array<string>;
+    'ai_suggestions'?: boolean;
+    'filters_hide'?: boolean;
+    'ai_assistant'?: boolean;
+}
 export interface UpdateCurrentUserRequest {
     'groups'?: Array<UpdateCurrentUserRequestGroupsInner>;
-    'config'?: UserConfig;
+    'config'?: UpdateCurrentUserConfig;
     'newpassword'?: string;
     'oldpassword'?: string;
     'fullName'?: string;
@@ -760,6 +779,12 @@ export interface UserConfig {
     'ai_suggestions'?: boolean;
     'filters_hide'?: boolean;
     'ai_assistant'?: boolean;
+    'raindrops_nested'?: boolean;
+    'raindrops_group'?: boolean;
+    'nav_highlights'?: boolean;
+    'nav_important'?: boolean;
+    'nav_reminder'?: boolean;
+    'nav_counts'?: boolean;
 }
 export interface UserDropbox {
     'enabled': boolean;

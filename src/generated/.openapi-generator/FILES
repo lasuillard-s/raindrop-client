@@ -90,6 +90,7 @@ docs/TokenErrorResponse.md
 docs/TokenResponse.md
 docs/UpdateCollectionRequest.md
 docs/UpdateCollectionResponse.md
+docs/UpdateCurrentUserConfig.md
 docs/UpdateCurrentUserRequest.md
 docs/UpdateCurrentUserRequestGroupsInner.md
 docs/UpdateCurrentUserResponse.md

@@ -6,7 +6,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **groups** | [**Array&lt;UpdateCurrentUserRequestGroupsInner&gt;**](UpdateCurrentUserRequestGroupsInner.md) |  | [optional] [default to undefined]
-**config** | [**UserConfig**](UserConfig.md) |  | [optional] [default to undefined]
+**config** | [**UpdateCurrentUserConfig**](UpdateCurrentUserConfig.md) |  | [optional] [default to undefined]
 **newpassword** | **string** |  | [optional] [default to undefined]
 **oldpassword** | **string** |  | [optional] [default to undefined]
 **fullName** | **string** |  | [optional] [default to undefined]
