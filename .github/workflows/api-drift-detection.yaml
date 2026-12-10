@@ -34,6 +34,7 @@ jobs:
         run: npm ci
 
       - name: Refresh test recordings
+        id: refresh
         env:
           __RAINDROP_CLIENT_TEST_API_TOKEN: ${{ secrets.__RAINDROP_CLIENT_TEST_API_TOKEN }}
           RAINDROP_CLIENT_REFRESH_RECORDINGS: "true"
@@ -53,22 +54,12 @@ jobs:
           fi
 
       - name: Check refreshed response types
-        id: schema
-        run: |
-          report="$RUNNER_TEMP/api-drift-report.md"
-          node .github/scripts/check-api-drift.mjs > "$report"
-
-          if [ -s "$report" ]; then
-            echo 'drift=true' >> "$GITHUB_OUTPUT"
-            {
-              echo '## API response schema differences'
-              echo
-              cat "$report"
-            } >> "$GITHUB_STEP_SUMMARY"
-          fi
+        id: type_tests
+        continue-on-error: true
+        run: npm run test:type
 
       - name: Create issue for API drift
-        if: steps.schema.outputs.drift == 'true'
+        if: steps.refresh.outcome == 'success' && steps.type_tests.outcome == 'failure'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
@@ -81,11 +72,7 @@ jobs:
           FINGERPRINT: "api-drift-detection:HVqRVovW6tqXX4HfQ8LLI9A71JRvnR79"
         run: |
           body_file="$RUNNER_TEMP/api-drift-issue.md"
-          {
-            echo "Refreshed API responses do not match the generated types. See [run attempt ${GITHUB_RUN_ATTEMPT}](${RUN_URL}) for details."
-            echo
-            cat "$RUNNER_TEMP/api-drift-report.md"
-          } > "$body_file"
+          echo "Type tests failed after refreshing the API recordings. See [run attempt ${GITHUB_RUN_ATTEMPT}](${RUN_URL}) for details." > "$body_file"
 
           existing_issue_number="$(gh issue list --search "is:open in:body ${FINGERPRINT}" --json number --jq '.[0].number // empty')"
           if [ -n "$existing_issue_number" ]; then
