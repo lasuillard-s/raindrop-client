@@ -22,6 +22,12 @@ Name | Type | Description | Notes
 **ai_suggestions** | **boolean** |  | [optional] [default to undefined]
 **filters_hide** | **boolean** |  | [optional] [default to undefined]
 **ai_assistant** | **boolean** |  | [optional] [default to undefined]
+**raindrops_nested** | **boolean** |  | [optional] [default to undefined]
+**raindrops_group** | **boolean** |  | [optional] [default to undefined]
+**nav_highlights** | **boolean** |  | [optional] [default to undefined]
+**nav_important** | **boolean** |  | [optional] [default to undefined]
+**nav_reminder** | **boolean** |  | [optional] [default to undefined]
+**nav_counts** | **boolean** |  | [optional] [default to undefined]
 
 ## Example
 
@@ -46,6 +52,12 @@ const instance: UserConfig = {
     ai_suggestions,
     filters_hide,
     ai_assistant,
+    raindrops_nested,
+    raindrops_group,
+    nav_highlights,
+    nav_important,
+    nav_reminder,
+    nav_counts,
 };
 ```
 

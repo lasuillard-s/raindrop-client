@@ -1093,7 +1093,7 @@ components:
       type: string
       enum: [member, viewer]
 
-    UserConfig:
+    UpdateCurrentUserConfig:
       type: object
       required:
         [
@@ -1142,6 +1142,24 @@ components:
           type: boolean
         ai_assistant:
           type: boolean
+
+    UserConfig:
+      allOf:
+        - $ref: "#/components/schemas/UpdateCurrentUserConfig"
+        - type: object
+          properties:
+            raindrops_nested:
+              type: boolean
+            raindrops_group:
+              type: boolean
+            nav_highlights:
+              type: boolean
+            nav_important:
+              type: boolean
+            nav_reminder:
+              type: boolean
+            nav_counts:
+              type: boolean
 
     Group:
       type: object
@@ -2815,7 +2833,7 @@ components:
                 items:
                   type: integer
         config:
-          $ref: "#/components/schemas/UserConfig"
+          $ref: "#/components/schemas/UpdateCurrentUserConfig"
         newpassword:
           type: string
         oldpassword:

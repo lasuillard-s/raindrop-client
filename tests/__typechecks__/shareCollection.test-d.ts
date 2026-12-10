@@ -5,6 +5,6 @@ it("shareCollection", () => {
   assertType<ShareCollectionResponse>({
     result: true,
     token: "<REDACTED>",
-    link: "https://app.raindrop.io/join/ca79c323-4d00-45ca-a84e-f509ce413242",
+    link: "https://app.raindrop.io/join/ef4d4fb1-def0-427e-955b-8c2f0e7d052f",
   });
 });

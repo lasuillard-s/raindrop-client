@@ -11,9 +11,9 @@ it("getPublicUserByName", () => {
       email: "",
       avatar: "",
       pro: false,
-      lastAction: "2026-08-04T00:51:39.326Z",
+      lastAction: "2026-12-10T07:03:30.542Z",
       registered: "2024-04-21T06:46:01.480Z",
-      lastUpdate: "2026-08-04T00:51:39.326Z",
+      lastUpdate: "2026-12-10T07:03:33.637Z",
       config: {
         raindrops_hide: [
           "list_excerpt",

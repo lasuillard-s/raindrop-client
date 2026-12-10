@@ -5,6 +5,6 @@ it("removeCollections", () => {
   assertType<RemoveCollectionsResponse>({
     result: true,
     modified: 1,
-    ids: [73607400],
+    ids: [78088683],
   });
 });

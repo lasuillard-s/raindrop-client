@@ -22,6 +22,10 @@ it("getCurrentUser", async ({ client, expect, generateTypeTest }) => {
           "filters_hide": false,
           "font_size": 0,
           "last_collection": -1,
+          "nav_counts": true,
+          "nav_highlights": true,
+          "nav_important": true,
+          "nav_reminder": true,
           "nested_view_legacy": true,
           "raindrops_buttons": [
             "select",
@@ -29,12 +33,14 @@ it("getCurrentUser", async ({ client, expect, generateTypeTest }) => {
             "edit",
             "remove",
           ],
+          "raindrops_group": true,
           "raindrops_hide": [
             "list_excerpt",
             "simple_excerpt",
             "grid_excerpt",
             "masonry_excerpt",
           ],
+          "raindrops_nested": true,
           "raindrops_search_by_score": true,
           "raindrops_search_incollection": false,
           "raindrops_sort": "title",
@@ -44,7 +50,7 @@ it("getCurrentUser", async ({ client, expect, generateTypeTest }) => {
         "files": {
           "lastCheckPoint": "<TIMESTAMP>",
           "size": 100000000,
-          "used": 0,
+          "used": 111258,
         },
         "fullName": "<NAME>",
         "groups": [
@@ -97,6 +103,10 @@ it("updateCurrentUser", async ({ client, expect, generateTypeTest }) => {
           "filters_hide": false,
           "font_size": 0,
           "last_collection": -1,
+          "nav_counts": true,
+          "nav_highlights": true,
+          "nav_important": true,
+          "nav_reminder": true,
           "nested_view_legacy": true,
           "raindrops_buttons": [
             "select",
@@ -104,12 +114,14 @@ it("updateCurrentUser", async ({ client, expect, generateTypeTest }) => {
             "edit",
             "remove",
           ],
+          "raindrops_group": true,
           "raindrops_hide": [
             "list_excerpt",
             "simple_excerpt",
             "grid_excerpt",
             "masonry_excerpt",
           ],
+          "raindrops_nested": true,
           "raindrops_search_by_score": true,
           "raindrops_search_incollection": false,
           "raindrops_sort": "title",
@@ -119,7 +131,7 @@ it("updateCurrentUser", async ({ client, expect, generateTypeTest }) => {
         "files": {
           "lastCheckPoint": "<TIMESTAMP>",
           "size": 100000000,
-          "used": 0,
+          "used": 111258,
         },
         "fullName": "<NAME>",
         "groups": [
@@ -157,6 +169,10 @@ it("updateCurrentUser", async ({ client, expect, generateTypeTest }) => {
           "filters_hide": false,
           "font_size": 0,
           "last_collection": -1,
+          "nav_counts": true,
+          "nav_highlights": true,
+          "nav_important": true,
+          "nav_reminder": true,
           "nested_view_legacy": true,
           "raindrops_buttons": [
             "select",
@@ -164,12 +180,14 @@ it("updateCurrentUser", async ({ client, expect, generateTypeTest }) => {
             "edit",
             "remove",
           ],
+          "raindrops_group": true,
           "raindrops_hide": [
             "list_excerpt",
             "simple_excerpt",
             "grid_excerpt",
             "masonry_excerpt",
           ],
+          "raindrops_nested": true,
           "raindrops_search_by_score": true,
           "raindrops_search_incollection": false,
           "raindrops_sort": "title",
@@ -179,7 +197,7 @@ it("updateCurrentUser", async ({ client, expect, generateTypeTest }) => {
         "files": {
           "lastCheckPoint": "<TIMESTAMP>",
           "size": 100000000,
-          "used": 0,
+          "used": 111258,
         },
         "fullName": "<NAME>",
         "groups": [

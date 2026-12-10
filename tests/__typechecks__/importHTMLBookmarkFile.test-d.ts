@@ -4,7 +4,7 @@ import type { ImportHTMLBookmarkFileResponse } from "~/generated/api";
 it("importHTMLBookmarkFile", () => {
   assertType<ImportHTMLBookmarkFileResponse>({
     result: true,
-    _id: "133e3d8c-e5fe-4ad4-9252-d1d243f87a7b",
+    _id: "4d14cf53-1362-454b-853c-b70708ff6c0f",
     count: { bookmarks: 8, duplicates: 0, folders: 2, tags: 0, highlights: 0 },
     folders: [
       {
@@ -22,8 +22,8 @@ it("importHTMLBookmarkFile", () => {
         parent: null,
         title: "Import",
         count: 7,
-        created: "2026-12-06T03:46:57.049Z",
-        lastUpdate: "2026-12-06T03:46:57.049Z",
+        created: "2026-12-10T07:03:31.247Z",
+        lastUpdate: "2026-12-10T07:03:31.247Z",
       },
     ],
   });
