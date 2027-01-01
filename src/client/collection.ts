@@ -9,8 +9,7 @@ type GetRootCollectionsResponseItem = GetRootCollectionsResponse["items"][0];
 type GetChildCollectionsResponseItem = GetChildCollectionsResponse["items"][0];
 
 export type CollectionItem =
-  | GetRootCollectionsResponseItem
-  | GetChildCollectionsResponseItem;
+  GetRootCollectionsResponseItem | GetChildCollectionsResponseItem;
 
 export class CollectionApi extends _CollectionApi {
   /**
